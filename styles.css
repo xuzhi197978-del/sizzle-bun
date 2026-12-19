@@ -43,6 +43,7 @@ figcaption{font-style:italic;color:var(--muted);margin-top:8px;text-align:center
 .row small{display:block;color:#a89f90;font-family:Helvetica,Arial,sans-serif;font-size:13px}
 .row span{color:var(--gold);font-size:20px;white-space:nowrap}
 .note{color:#a89f90;font-size:14px;margin:-4px 0 4px}
+.note-buns{color:#d9c79a;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.04em;margin:0 0 8px}
 .closing{text-align:center;font-style:italic;font-size:26px;color:var(--gold);margin:50px 0 0}
 .story{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:center}
 .story-img img{border-radius:4px;box-shadow:0 14px 40px rgba(0,0,0,.15)}
@@ -50,7 +51,7 @@ figcaption{font-style:italic;color:var(--muted);margin-top:8px;text-align:center
 .quote{font-size:28px!important;font-style:italic;color:var(--gold)}
 .partner{background:#1b1b1b;color:var(--ivory);text-align:center}
 .partner p{max-width:720px;margin:0 auto 30px;font-size:18px}
-footer{background:var(--black);color:var(--ivory);text-align:center;padding:40px 5vw;border-top:1px solid #2a2a2a}
+footer{background:var(--black);color:var(--ivory);text-align:center;padding:40px 5vw calc(100px + env(safe-area-inset-bottom));border-top:1px solid #2a2a2a}
 footer img{margin:0 auto 10px;background:#fff;border-radius:50%}
 footer .small{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#a89f90}
 footer a{color:var(--gold)}
